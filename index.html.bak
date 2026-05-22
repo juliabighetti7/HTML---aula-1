@@ -1,0 +1,27 @@
+<html lang="pt-BR" >
+	<head>
+		<meta charset="UTF-8" >
+		<title> Projeto Aula </title>
+	</head>
+	
+	<body>
+		<h1> Página com imagem </h1>
+		<p>
+			A patir de agora, vamos quebrar a linha: <br> 2
+		</p>
+		
+		<hr> 
+		
+		<p>
+			Apenas a palavra em <strong> "negrito" </strong> estará em negrito. <br>
+			<em> "Itálico" </em> estará em itálico.
+		</p>
+		
+		<a href="https://www.youtube.com/" > Clique aqui para abrir o Youtube </a>
+	
+		<img style="width:400px" src="Imagens/youtube kids.jpg" > 
+	
+		
+	
+	</body>
+</html>
